@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import ActivitiesList from './features/ActivitiesList/ActivitiesList.vue'
+import ActivitiesList from './features/ActivitiesList.vue'
 import Page from './components/Page.vue'
 </script>
 

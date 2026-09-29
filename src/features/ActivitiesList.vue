@@ -1,8 +1,8 @@
 <script lang="ts" setup>
-import ActivityCard from '../Activity/activity-card.vue'
+import ActivityCard from './ActivityCard.vue'
 
 // Remove and replace by back-end data when available
-import activities from '../../../activities-list-temporary.json'
+import activities from '../../activities-list-temporary.json'
 </script>
 
 <template>
@@ -22,7 +22,7 @@ import activities from '../../../activities-list-temporary.json'
 </template>
 
 <style lang="scss">
-@use '../../styles/breakpoints';
+@use '../styles/breakpoints';
 
 .cards_wrapper {
   display: grid;
